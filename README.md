@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-11-30`
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-11-30`
-- Pull request merged: [hvt299/Christmas-Wishes-Web#17](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-11-30`
-- Pull request merged: [hvt299/Christmas-Wishes-Backend#14](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-11-30`
-- Pull request opened: [hvt299/Christmas-Wishes-Backend#14](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-11-30`
+- Pull request merged: [hvt299/Verisem-Backend#53](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
+- Pull request merged: [hvt299/Verisem-Web#40](https://github.com/hvt299/Verisem-Web) · `2026-12-02`
+- Pull request opened: [hvt299/Verisem-Backend#53](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
+- Pull request opened: [hvt299/Verisem-Web#40](https://github.com/hvt299/Verisem-Web) · `2026-12-02`
+- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-01`
 <!-- recent-activity:end -->
 
 ---
