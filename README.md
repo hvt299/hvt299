@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
-- Pull request merged: [hvt299/Verisem-Backend#53](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
-- Pull request merged: [hvt299/Verisem-Web#40](https://github.com/hvt299/Verisem-Web) · `2026-12-02`
-- Pull request opened: [hvt299/Verisem-Backend#53](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
-- Pull request opened: [hvt299/Verisem-Web#40](https://github.com/hvt299/Verisem-Web) · `2026-12-02`
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-01`
+- Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-03`
+- Pushed **1 commit** to [hvt299/Verisem-Web](https://github.com/hvt299/Verisem-Web) · `2026-12-02`
+- Created branch `fix/report-and-demo-bugs` in [hvt299/Verisem-Web](https://github.com/hvt299/Verisem-Web) · `2026-12-02`
+- Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
+- Created branch `fix/repo-hygiene-and-benchmark` in [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
 <!-- recent-activity:end -->
 
 ---
