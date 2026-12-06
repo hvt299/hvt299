@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
+- Pushed **1 commit** to [hvt299/Verisem-Web](https://github.com/hvt299/Verisem-Web) · `2026-12-05`
 - Pushed **1 commit** to [hvt299/Verisem-Web](https://github.com/hvt299/Verisem-Web) · `2026-12-03`
 - Created branch `fix/report-and-demo-bugs` in [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
 - Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
 - Created branch `feat/forensics-upgrade` in [hvt299/Verisem-Web](https://github.com/hvt299/Verisem-Web) · `2026-12-02`
-- Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-02`
 <!-- recent-activity:end -->
 
 ---
