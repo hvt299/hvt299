@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
+- Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-06`
+- Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-05`
 - Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-05`
 - Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-06`
 - Pull request merged: [hvt299/Christmas-Wishes-Backend#18](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-12-06`
-- Pull request merged: [hvt299/Christmas-Wishes-Web#21](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-06`
-- Pull request opened: [hvt299/Christmas-Wishes-Web#21](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-06`
 <!-- recent-activity:end -->
 
 ---
