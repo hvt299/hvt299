@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
+- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-13`
+- Pushed **1 commit** to [hvt299/Christmas-Wishes-Backend](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-12-13`
+- Pushed **1 commit** to [hvt299/Christmas-Wishes-Backend](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-12-13`
+- Created branch `main` in [hvt299/my-portfolio](https://github.com/hvt299/my-portfolio) · `2026-12-12`
 - Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-12`
-- Pushed **1 commit** to [hvt299/Tet-Countdown-Backend](https://github.com/hvt299/Tet-Countdown-Backend) · `2026-12-11`
-- Pushed **1 commit** to [hvt299/Tet-Countdown-Web](https://github.com/hvt299/Tet-Countdown-Web) · `2026-12-11`
-- Pushed **1 commit** to [hvt299/Tet-Countdown-Backend](https://github.com/hvt299/Tet-Countdown-Backend) · `2026-12-11`
-- Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-10`
 <!-- recent-activity:end -->
 
 ---
