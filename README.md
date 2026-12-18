@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-13`
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-13`
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-13`
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Backend](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-12-13`
-- Pushed **1 commit** to [hvt299/Christmas-Wishes-Backend](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-12-13`
+- Created branch `fix/google-email-username` in [hvt299/Tet-Countdown-Backend](https://github.com/hvt299/Tet-Countdown-Backend) · `2026-12-18`
+- Created branch `feature/christmas-ui-tree-export` in [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-18`
+- Pull request merged: [hvt299/Tet-Countdown-Backend#7](https://github.com/hvt299/Tet-Countdown-Backend) · `2026-12-18`
+- Pull request merged: [hvt299/Christmas-Wishes-Web#25](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-18`
+- Pull request merged: [hvt299/Christmas-Wishes-Backend#22](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-12-18`
 <!-- recent-activity:end -->
 
 ---
