@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
-- Created branch `fix/google-email-username` in [hvt299/Tet-Countdown-Backend](https://github.com/hvt299/Tet-Countdown-Backend) · `2026-12-18`
-- Created branch `feature/christmas-ui-tree-export` in [hvt299/Christmas-Wishes-Web](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-18`
-- Pull request merged: [hvt299/Tet-Countdown-Backend#7](https://github.com/hvt299/Tet-Countdown-Backend) · `2026-12-18`
-- Pull request merged: [hvt299/Christmas-Wishes-Web#25](https://github.com/hvt299/Christmas-Wishes-Web) · `2026-12-18`
-- Pull request merged: [hvt299/Christmas-Wishes-Backend#22](https://github.com/hvt299/Christmas-Wishes-Backend) · `2026-12-18`
+- Pull request merged: [hvt299/Market-App#19](https://github.com/hvt299/Market-App) · `2026-12-19`
+- Pull request opened: [hvt299/Market-App#19](https://github.com/hvt299/Market-App) · `2026-12-19`
+- Pull request merged: [hvt299/Market-App#18](https://github.com/hvt299/Market-App) · `2026-12-19`
+- Pull request opened: [hvt299/Market-App#18](https://github.com/hvt299/Market-App) · `2026-12-19`
+- Published [Market App v1.0.0 — Initial Release](https://github.com/hvt299/Market-App/releases/tag/v1.0.0) in [hvt299/Market-App](https://github.com/hvt299/Market-App) · `2026-12-19`
 <!-- recent-activity:end -->
 
 ---
