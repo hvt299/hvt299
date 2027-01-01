@@ -36,11 +36,11 @@ I'm a Software Engineering student at the **Vietnam–Korea University of Inform
 ### ⚡ Recent Public Activity
 
 <!-- recent-activity:start -->
-- Pushed **1 commit** to [hvt299/Verisem-Backend](https://github.com/hvt299/Verisem-Backend) · `2026-12-30`
-- Pull request merged: [hvt299/Verisem-Web#46](https://github.com/hvt299/Verisem-Web) · `2026-12-31`
-- Pull request merged: [hvt299/Verisem-Backend#60](https://github.com/hvt299/Verisem-Backend) · `2026-12-31`
-- Pull request opened: [hvt299/Verisem-Web#46](https://github.com/hvt299/Verisem-Web) · `2026-12-31`
-- Pull request opened: [hvt299/Verisem-Backend#60](https://github.com/hvt299/Verisem-Backend) · `2026-12-31`
+- Pushed **1 commit** to [hvt299/Exam-Generator-Web](https://github.com/hvt299/Exam-Generator-Web) · `2026-12-30`
+- Pushed **1 commit** to [hvt299/Exam-Generator-Web](https://github.com/hvt299/Exam-Generator-Web) · `2027-01-01`
+- Pushed **1 commit** to [hvt299/Exam-Generator-Web](https://github.com/hvt299/Exam-Generator-Web) · `2026-12-30`
+- Pushed **1 commit** to [hvt299/Verisem-Web](https://github.com/hvt299/Verisem-Web) · `2026-12-31`
+- Pushed **1 commit** to [hvt299/Verisem-Web](https://github.com/hvt299/Verisem-Web) · `2026-12-31`
 <!-- recent-activity:end -->
 
 ---
